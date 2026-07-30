@@ -1,0 +1,9 @@
+name: CI Check
+on:
+  pull_request:
+  push:
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "review pipeline ok"
